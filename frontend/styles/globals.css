@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap');
+
+:root {
+  --bg: #080810; --surface: #0f0f1a; --surface2: #151525;
+  --border: #1a1a2e; --accent: #ff3c3c; --accent2: #00e5ff;
+  --accent3: #a8ff3c; --gold: #ffd24d; --purple: #c084fc;
+  --text: #e8e8f0; --muted: #555570;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { background: var(--bg); color: var(--text); font-family: 'Syne', sans-serif; min-height: 100vh; font-size: 14px; }
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+button { cursor: pointer; font-family: inherit; }
+.mono { font-family: 'Space Mono', monospace; }
